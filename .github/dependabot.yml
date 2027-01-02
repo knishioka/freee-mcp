@@ -18,10 +18,20 @@ updates:
       prefix: "chore"
       include: "scope"
     groups:
+      # These must have the same version, so majors go in one pull request too.
+      vitest:
+        patterns:
+          - "vitest"
+          - "@vitest/*"
       npm-minor-and-patch:
         update-types:
           - "minor"
           - "patch"
+    ignore:
+      # The types follow the oldest Node.js version in package.json's engines.
+      - dependency-name: "@types/node"
+        update-types:
+          - "version-update:semver-major"
 
   # Enable version updates for GitHub Actions
   - package-ecosystem: "github-actions"
