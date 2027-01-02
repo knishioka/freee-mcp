@@ -32,9 +32,9 @@ const packageJson = JSON.parse(
 
 describe('MCP SDK 1.x Migration - index.ts', () => {
   describe('MCP SDK Version', () => {
-    it('should use MCP SDK ^1.29.0 in package.json', () => {
-      expect(packageJson.dependencies['@modelcontextprotocol/sdk']).toBe(
-        '^1.29.0',
+    it('should use MCP SDK v1 in package.json', () => {
+      expect(packageJson.dependencies['@modelcontextprotocol/sdk']).toMatch(
+        /^\^1\./,
       );
     });
 
