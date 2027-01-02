@@ -32,6 +32,10 @@ updates:
       - dependency-name: "@types/node"
         update-types:
           - "version-update:semver-major"
+      # typescript-eslint supports TypeScript below 6.1 only. Drop this once it supports 7.
+      - dependency-name: "typescript"
+        update-types:
+          - "version-update:semver-major"
 
   # Enable version updates for GitHub Actions
   - package-ecosystem: "github-actions"
