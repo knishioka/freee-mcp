@@ -20,7 +20,7 @@ A Model Context Protocol (MCP) server that provides integration with freee accou
 
 ## Prerequisites
 
-- Node.js 20 or higher
+- Node.js 22.13 or higher
 - freee API credentials (Client ID and Client Secret)
 - freee account with API access
 

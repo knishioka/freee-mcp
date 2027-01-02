@@ -29,7 +29,7 @@
   "author": "knishioka",
   "license": "MIT",
   "engines": {
-    "node": "^20.19.0 || ^22.13.0 || >=24",
+    "node": "^22.13.0 || >=24",
     "npm": ">=9.0.0"
   },
   "dependencies": {
@@ -42,17 +42,17 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/debug": "^4.1.13",
-    "@types/node": "^20.19.0",
+    "@types/node": "^22.20.8",
     "@typescript-eslint/eslint-plugin": "^8.77.0",
     "@typescript-eslint/parser": "^8.72.1",
-    "@vitest/coverage-v8": "^4.1.9",
+    "@vitest/coverage-v8": "^5.1.2",
     "eslint": "^10.17.0",
     "globals": "^17.15.1",
     "husky": "^9.1.7",
-    "lint-staged": "^15.2.10",
+    "lint-staged": "^17.7.1",
     "tsx": "^4.23.16",
     "typescript": "^6.0.3",
-    "vitest": "^4.1.9"
+    "vitest": "^5.1.2"
   },
   "lint-staged": {
     "src/**/*.{ts,tsx}": [
